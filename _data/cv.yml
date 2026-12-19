@@ -45,7 +45,7 @@
     - title: >
         <a href="https://openreview.net/pdf?id=9CLIgl5JGV">Base composition confounds classifier-free guidance in DNA diffusion models</a>
       year: 2027
-      description: International Conference on Learning Representations (ICLR)
+      description: ICLR
     - title: >
         <a href="https://doi.org/10.1371/journal.pgen.1012321">GPC: An expressive and tractable deep generative model for genetic variation data</a>
       year: 2026

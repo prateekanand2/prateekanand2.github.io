@@ -83,7 +83,7 @@
     "publications": [
         {
             "name": "Base composition confounds classifier-free guidance in DNA diffusion models",
-            "publisher": "International Conference on Learning Representations (ICLR)",
+            "publisher": "ICLR",
             "releaseDate": "2027",
             "url": "https://openreview.net/pdf?id=9CLIgl5JGV",
             "summary": "Method: BaseDiff"
