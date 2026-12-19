@@ -22,7 +22,7 @@
       institution: UCLA Computer Science | Sriram Lab
       year: 06/2022 - now
       description:
-        - Developing discrete diffusion models and improved guidance methods for cell-type-specific enhancer design (under review).
+        - Developing discrete diffusion models and improved guidance methods for cell-type-specific enhancer design.
         - Building deep generative models of genetic variation for synthetic data and imputation.
         - Developing ensemble machine learning approaches for imputing rare variants across diverse ancestries (under review).
         - Creating scalable machine learning/statistical software to understand human genetic architecture.
@@ -42,6 +42,10 @@
 - title: Publications
   type: time_table
   contents:
+    - title: >
+        <a href="https://openreview.net/pdf?id=9CLIgl5JGV">Base composition confounds classifier-free guidance in DNA diffusion models</a>
+      year: 2027
+      description: International Conference on Learning Representations (ICLR)
     - title: >
         <a href="https://doi.org/10.1371/journal.pgen.1012321">GPC: An expressive and tractable deep generative model for genetic variation data</a>
       year: 2026

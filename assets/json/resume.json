@@ -54,7 +54,7 @@
             "name": "UCLA Computer Science | Sriram Lab",
             "position": "Graduate Student Researcher",
             "startDate": "06\/2022",
-            "summary": "Developing discrete diffusion models and improved guidance methods for cell-type-specific enhancer design (under review).",
+            "summary": "Developing discrete diffusion models and improved guidance methods for cell-type-specific enhancer design.",
             "highlights": [
                 "Building deep generative models of genetic variation for synthetic data and imputation",
                 "Developing ensemble machine learning approaches for imputing rare variants across diverse ancestries (under review)",
@@ -81,6 +81,13 @@
         }
     ],
     "publications": [
+        {
+            "name": "Base composition confounds classifier-free guidance in DNA diffusion models",
+            "publisher": "International Conference on Learning Representations (ICLR)",
+            "releaseDate": "2027",
+            "url": "https://openreview.net/pdf?id=9CLIgl5JGV",
+            "summary": "Method: BaseDiff"
+        },
         {
             "name": "GPC: An expressive and tractable deep generative model for genetic variation data",
             "publisher": "PLOS Genetics",
