@@ -91,14 +91,14 @@
         {
             "name": "GPC: An expressive and tractable deep generative model for genetic variation data",
             "publisher": "PLOS Genetics",
-            "releaseDate": "2026-10",
+            "releaseDate": "2026-10-06",
             "url": "https://doi.org/10.1371/journal.pgen.1012321",
             "summary": "Method: GPC"
         },
         {
             "name": "The Label is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
             "publisher": "Machine Learning for Health (ML4H) — Proceedings Track",
-            "releaseDate": "2026-09",
+            "releaseDate": "2026-10",
             "url": "https://openreview.net/forum?id=icuB1d7to4"
         },
         {
